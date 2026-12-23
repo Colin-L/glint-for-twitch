@@ -6,6 +6,11 @@
                                                             "version":  "1.0.3",
                                                             "update_link":  "https://github.com/Colin-L/glint-for-twitch/releases/download/v1.0.3/Glint-for-Twitch-1.0.3-signed.xpi",
                                                             "update_hash":  "sha256:59ca103b3946df0cb9e42d991d9639f0c7e310a353b0c074f8d05fa1d6d03197"
+                                                        },
+                                                        {
+                                                            "version":  "1.0.4",
+                                                            "update_link":  "https://github.com/Colin-L/glint-for-twitch/releases/download/v1.0.4/Glint-for-Twitch-1.0.4-signed.xpi",
+                                                            "update_hash":  "sha256:6e0836e27d7d16d8278a0e2c9c862e98010d64e3c590d6f0096738858115b060"
                                                         }
                                                     ]
                                     }
